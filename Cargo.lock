@@ -51,6 +51,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "arbi"
+version = "0.8.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "46470b67303fdb41173bc4b4436ffb21de6fdd3b3d36157813fbd2547cbd3ba3"
+
+[[package]]
 name = "autocfg"
 version = "1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -66,6 +72,7 @@ checksum = "be5eb007b7cacc6c660343e96f650fedf4b5a77512399eb952ca6642cf8d13f7"
 name = "bigint-benchmark"
 version = "0.4.1"
 dependencies = [
+ "arbi",
  "clap",
  "dashu",
  "ibig",

@@ -91,3 +91,17 @@ impl Number for dashu::Natural {
         self * rhs
     }
 }
+
+impl Number for arbi::Arbi {
+    fn pow(&self, exp: u32) -> Self {
+        arbi::Pow::pow(self, exp as usize)
+    }
+
+    fn to_hex(&self) -> String {
+        format!("{:x}", self)
+    }
+
+    fn mul_ref(&self, rhs: &Self) -> Self {
+        self * rhs
+    }
+}
