@@ -52,9 +52,9 @@ dependencies = [
 
 [[package]]
 name = "arbi"
-version = "0.8.1"
+version = "0.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "46470b67303fdb41173bc4b4436ffb21de6fdd3b3d36157813fbd2547cbd3ba3"
+checksum = "2a39a1df3da1fa14b7e87beee315f36b316f8e39b9f6bd213e6566e5161e1b5e"
 
 [[package]]
 name = "autocfg"

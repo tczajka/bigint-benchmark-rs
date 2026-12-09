@@ -16,7 +16,7 @@ Each benchmark is run 5 times, with the calculation repeated for at least 10 sec
 | [dashu](https://crates.io/crates/dashu)           | 0.4.2   | MIT or Apache 2.0 | Fork of [ibig](https://crates.io/crates/ibig). Pure Rust, no_std                         |
 | [num-bigint](https://crates.io/crates/num-bigint) | 0.4.6   | MIT or Apache 2.0 | Pure Rust, no_std                                                                        |
 | [ibig](https://crates.io/crates/ibig)             | 0.3.6   | MIT or Apache 2.0 | Pure Rust, no_std                                                                        |
-| [arbi](https://crates.io/crates/arbi)             | 0.8.1   | MIT or Apache 2.0 | Pure Rust, no_std                                                                        |
+| [arbi](https://crates.io/crates/arbi)             | 0.9.0   | MIT or Apache 2.0 | Pure Rust, no_std                                                                        |
 
 
 ## Results
