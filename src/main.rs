@@ -17,7 +17,7 @@ fn main() {
                 .short('l')
                 .long("lib")
                 .help("Library to use")
-                .value_parser(["dashu", "ibig", "malachite", "num-bigint", "rug"])
+                .value_parser(["dashu", "ibig", "malachite", "num-bigint", "rug", "arbi"])
                 .required(true)
                 .action(ArgAction::Append),
         )
@@ -132,6 +132,7 @@ fn run_task(lib: &str, task: &str, n: u32, iter: u32) -> (String, Duration) {
         "rug" => run_task_using::<rug::Integer>(task, n, iter),
         "malachite" => run_task_using::<malachite::natural::Natural>(task, n, iter),
         "dashu" => run_task_using::<dashu::Natural>(task, n, iter),
+        "arbi" => run_task_using::<arbi::Arbi>(task, n, iter),
         _ => unreachable!(),
     }
 }

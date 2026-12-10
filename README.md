@@ -16,6 +16,7 @@ Each benchmark is run 5 times, with the calculation repeated for at least 10 sec
 | [dashu](https://crates.io/crates/dashu)           | 0.4.2   | MIT or Apache 2.0 | Fork of [ibig](https://crates.io/crates/ibig). Pure Rust, no_std                         |
 | [num-bigint](https://crates.io/crates/num-bigint) | 0.4.6   | MIT or Apache 2.0 | Pure Rust, no_std                                                                        |
 | [ibig](https://crates.io/crates/ibig)             | 0.3.6   | MIT or Apache 2.0 | Pure Rust, no_std                                                                        |
+| [arbi](https://crates.io/crates/arbi)             | 0.9.0   | MIT or Apache 2.0 | Pure Rust, no_std                                                                        |
 
 
 ## Results
@@ -27,6 +28,7 @@ Each benchmark is run 5 times, with the calculation repeated for at least 10 sec
 | [dashu](https://crates.io/crates/dashu)           |  0.019 | 0.497 |  10.324 |   0.609 |   14.500 |        2.798 |
 | [num-bigint](https://crates.io/crates/num-bigint) |  0.019 | 0.582 |  18.261 |   0.741 |   23.821 |        5.430 |
 | [ibig](https://crates.io/crates/ibig)             |  0.019 | 0.602 |  19.094 |   0.759 |   25.171 |        5.193 |
+| [arbi](https://crates.io/crates/arbi)             |  x.xxx | x.xxx |   x.xxx |   x.xxx |    x.xxx |        x.xxx |
 
 Times in seconds.
 
@@ -34,29 +36,31 @@ Times in seconds.
 
 Calculate 100 digits of `e` and compare answers:
 ```
-$ bigint-benchmark --task e --lib ibig --lib num-bigint --lib rug --lib malachite --lib dashu -n 100 print                                             
+$ bigint-benchmark --task e --lib ibig --lib num-bigint --lib rug --lib malachite --lib dashu --lib arbi -n 100 print                                             
 answer = 2.718281828459045235360287471352662497757247093699959574966967627724076630353547594571382178525166427
 ibig       agrees
 num-bigint agrees
 rug        agrees
 malachite  agrees
 dashu      agrees
+arbi       agrees
 ```
 
 Calculate the 500-th Fibonacci number and compare answers:
 ```
-$ bigint-benchmark --task fib --lib ibig --lib num-bigint --lib rug --lib malachite --lib dashu -n 500 print                                            
+$ bigint-benchmark --task fib --lib ibig --lib num-bigint --lib rug --lib malachite --lib dashu --lib arbi -n 500 print                                            
 answer = 139423224561697880139724382870407283950070256587697307264108962948325571622863290691557658876222521294125
 ibig       agrees
 num-bigint agrees
 rug        agrees
 malachite  agrees
 dashu      agrees
+arbi       agrees
 ```
 
 Benchmark calculating a million digits of e:
 ```
-$ bigint-benchmark --task e --lib ibig --lib num-bigint --lib rug --lib malachite --lib dashu -n 1000000 benchmark
+$ bigint-benchmark --task e --lib ibig --lib num-bigint --lib rug --lib malachite --lib dashu --lib arbi -n 1000000 benchmark
 ```
 
 ## Tasks
