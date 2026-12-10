@@ -13,10 +13,10 @@ Each benchmark is run 5 times, with the calculation repeated for at least 10 sec
 |---------------------------------------------------|---------|-------------------|------------------------------------------------------------------------------------------|
 | [malachite](https://crates.io/crates/malachite)   | 0.14.0  | LGPL 3.0          | Derived from [GMP](https://gmplib.org) and [FLINT](https://www.flintlib.org/). Pure Rust, no_std |
 | [rug](https://crates.io/crates/rug)               | 1.30.0  | LGPL 3.0          | Links to [GMP](https://gmplib.org/)                                                      |
+| [arbi](https://crates.io/crates/arbi)             | 0.9.0   | MIT or Apache 2.0 | Pure Rust, no_std                                                                        |
 | [dashu](https://crates.io/crates/dashu)           | 0.4.2   | MIT or Apache 2.0 | Fork of [ibig](https://crates.io/crates/ibig). Pure Rust, no_std                         |
 | [num-bigint](https://crates.io/crates/num-bigint) | 0.4.6   | MIT or Apache 2.0 | Pure Rust, no_std                                                                        |
 | [ibig](https://crates.io/crates/ibig)             | 0.3.6   | MIT or Apache 2.0 | Pure Rust, no_std                                                                        |
-| [arbi](https://crates.io/crates/arbi)             | 0.9.0   | MIT or Apache 2.0 | Pure Rust, no_std                                                                        |
 
 
 ## Results
