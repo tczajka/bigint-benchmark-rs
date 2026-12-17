@@ -17,8 +17,14 @@ ibig = "=0.3.6"
 num-bigint = "=0.5.1"
 rug = "=1.30.0"
 malachite = "=0.14.0"
-dashu = "=0.6.2"
+dashu = "=0.6.4"
 arbi = "=0.9.0"
+
+[features]
+# Opt-in: benchmark dashu with its `fma-ntt` multiplication backend. The backend is
+# compiled only for targets with a fused f64 multiply-add, so build with e.g.
+# `RUSTFLAGS="-C target-cpu=native"`.
+dashu-fma-ntt = ["dashu/fma-ntt"]
 
 [profile.release]
 lto = true
