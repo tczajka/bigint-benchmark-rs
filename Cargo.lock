@@ -52,9 +52,9 @@ dependencies = [
 
 [[package]]
 name = "arbi"
-version = "0.9.0"
+version = "0.10.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2a39a1df3da1fa14b7e87beee315f36b316f8e39b9f6bd213e6566e5161e1b5e"
+checksum = "727b86c5ca3e9c73ca4faf6f9e486407ef2c9d5ca78add58750ba565b18c92a4"
 
 [[package]]
 name = "autocfg"
@@ -283,9 +283,9 @@ checksum = "b6d2cec3eae94f9f509c767b45932f1ada8350c4bdb85af2fcab4a3c14807981"
 
 [[package]]
 name = "malachite"
-version = "0.14.0"
+version = "0.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e5fc65908668425c7e9141f2a7932c6b942dad9ad4b7a89ddc2fbd6607df25a4"
+checksum = "03343720e191e63b9878239ff610e0cb69166070d4e5613d1319685c70efb922"
 dependencies = [
  "malachite-base",
  "malachite-float",
@@ -295,9 +295,9 @@ dependencies = [
 
 [[package]]
 name = "malachite-base"
-version = "0.14.0"
+version = "0.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d5399d024a5e8fd066c158d208a02fb2dabb737c401ab03954f27d170fd49ffc"
+checksum = "1670019dae28ce187d8063adaa119a255dd4ebccd65687d8a331293190e3969f"
 dependencies = [
  "hashbrown",
  "itertools",
@@ -307,11 +307,12 @@ dependencies = [
 
 [[package]]
 name = "malachite-float"
-version = "0.14.0"
+version = "0.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "63cd362b63476f73453d2927087338aac56935030a5c527b9f6b3e22fa61d4be"
+checksum = "ac72858aefdfbf2fa3c8f41947201076873c22b5439a1d6cfa4c73c766c5caf4"
 dependencies = [
  "itertools",
+ "libm",
  "malachite-base",
  "malachite-nz",
  "malachite-q",
@@ -319,9 +320,9 @@ dependencies = [
 
 [[package]]
 name = "malachite-nz"
-version = "0.14.0"
+version = "0.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7ac55a9e8426447c374668b93c35b7b6ab43a21dc7ba97ad0e852be2305a5900"
+checksum = "3b9522dacf7850e1cf1ca325ee57fe5e29d35f4929365acf233af363f65cf8c5"
 dependencies = [
  "bytemuck",
  "itertools",
@@ -332,9 +333,9 @@ dependencies = [
 
 [[package]]
 name = "malachite-q"
-version = "0.14.0"
+version = "0.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "070267491ad6c23e504a71368542a2376d62f6622286be47870d7dcd56f24fce"
+checksum = "de7de68ae8b4af62f27f01df2d315a7eca27ad83fe7b57d062441b0a4417f48e"
 dependencies = [
  "itertools",
  "libm",
